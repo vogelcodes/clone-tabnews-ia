@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light dark;
+  --cor-fundo: #f6f8fa;
+  --cor-cartao: #ffffff;
+  --cor-borda: #d0d7de;
+  --cor-texto: #1f2328;
+  --cor-texto-suave: #57606a;
+  --cor-destaque: #0969da;
+  --cor-destaque-fundo: #ddf4ff;
+  --cor-botao-fundo: #24292f;
+  --cor-botao-texto: #ffffff;
+  --cor-botao-hover: #32383f;
+  --cor-estatistica-fundo: #f6f8fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cor-fundo: #0d1117;
+    --cor-cartao: #161b22;
+    --cor-borda: #30363d;
+    --cor-texto: #e6edf3;
+    --cor-texto-suave: #9198a1;
+    --cor-destaque: #58a6ff;
+    --cor-destaque-fundo: rgba(56, 139, 253, 0.15);
+    --cor-botao-fundo: #f0f6fc;
+    --cor-botao-texto: #0d1117;
+    --cor-botao-hover: #d0d7de;
+    --cor-estatistica-fundo: #0d1117;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
